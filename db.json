@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "category": "DevOps",
+      "course_title": "DevOps with AWS",
+      "rating": 5,
+      "instructor": "Mr. Veera Babu",
+      "start_date": "2026-01-19",
+      "duration": "3 Months",
+      "image_url": "https://yourdomain.com/images/devops-aws.png"
+    },
+    {
+      "id": 2,
+      "category": "Python",
+      "course_title": "Python Full Stack",
+      "rating": 4.8,
+      "instructor": "Mr. Ravi Kumar",
+      "start_date": "2026-02-01",
+      "duration": "4 Months",
+      "image_url": "https://yourdomain.com/images/python.png"
+    },
+    {
+      "id": 3,
+      "category": "Java",
+      "course_title": "Java Full Stack",
+      "rating": 4.7,
+      "instructor": "Ms. Anjali Sharma",
+      "start_date": "2026-01-25",
+      "duration": "4 Months",
+      "image_url": "https://yourdomain.com/images/java.png"
+    },
+    {
+      "id": 4,
+      "category": "Data Science",
+      "course_title": "Data Science with Python",
+      "rating": 4.9,
+      "instructor": "Mr. Suresh Reddy",
+      "start_date": "2026-02-10",
+      "duration": "5 Months",
+      "image_url": "https://yourdomain.com/images/data-science.png"
+    },
+    {
+      "id": 5,
+      "category": "Machine Learning",
+      "course_title": "Machine Learning",
+      "rating": 4.6,
+      "instructor": "Mr. Akash Verma",
+      "start_date": "2026-02-05",
+      "duration": "4 Months",
+      "image_url": "https://yourdomain.com/images/ml.png"
+    },
+    {
+      "id": 6,
+      "category": "Cloud Computing",
+      "course_title": "AWS Cloud Practitioner",
+      "rating": 4.8,
+      "instructor": "Mr. Naveen Rao",
+      "start_date": "2026-01-30",
+      "duration": "3 Months",
+      "image_url": "https://yourdomain.com/images/aws.png"
+    },
+    {
+      "id": 7,
+      "category": "Web Development",
+      "course_title": "MERN Stack",
+      "rating": 4.7,
+      "instructor": "Mr. Rahul Mehta",
+      "start_date": "2026-02-15",
+      "duration": "4 Months",
+      "image_url": "https://yourdomain.com/images/mern.png"
+    },
+    {
+      "id": 8,
+      "category": "Cyber Security",
+      "course_title": "Cyber Security Essentials",
+      "rating": 4.5,
+      "instructor": "Mr. Amit Singh",
+      "start_date": "2026-02-20",
+      "duration": "3 Months",
+      "image_url": "https://yourdomain.com/images/cyber.png"
+    }
+  ]
+}
